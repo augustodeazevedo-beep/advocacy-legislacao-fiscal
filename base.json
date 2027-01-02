@@ -16,7 +16,7 @@
       "titulo": "Lei Complementar 214/2025 (IBS, CBS e IS)",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
       "tipo": "html",
-      "ultimaVerificacaoEm": "2027-01-01T16:19:00.870Z",
+      "ultimaVerificacaoEm": "2027-01-02T15:00:42.222Z",
       "status": "falha",
       "ultimoHash": "58ce735618eea618d8223837725cfa42a0a3054b90b4248f7f1795372f2859d3",
       "erro": "fetch failed — ECONNRESET read ECONNRESET"
@@ -28,7 +28,7 @@
       "titulo": "Emenda Constitucional 132/2023 (Reforma Tributária)",
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm",
       "tipo": "html",
-      "ultimaVerificacaoEm": "2027-01-01T16:19:00.870Z",
+      "ultimaVerificacaoEm": "2027-01-02T15:00:42.222Z",
       "status": "falha",
       "ultimoHash": "58ce735618eea618d8223837725cfa42a0a3054b90b4248f7f1795372f2859d3",
       "erro": "fetch failed — ECONNRESET read ECONNRESET"
@@ -40,10 +40,10 @@
       "titulo": "Calculadora RTC — regime regular (última versão publicada)",
       "url": "https://api.github.com/repos/ReceitaFederal/calculadora-rtc-regime-regular/releases/latest",
       "tipo": "github-release",
-      "ultimaVerificacaoEm": "2027-01-01T16:19:00.870Z",
+      "ultimaVerificacaoEm": "2027-01-02T15:00:42.222Z",
       "status": "mudou",
-      "ultimoHash": "408fa432fcd150d42d46d7669a20ebd2686d98f930c15aea0259599e2582b82c",
-      "ultimaMudancaEm": "2027-01-01T16:19:00.870Z"
+      "ultimoHash": "0adaea3a6e735126fa18667a9494d19f72f3749d9525cb6a8abef91400202d9b",
+      "ultimaMudancaEm": "2027-01-02T15:00:42.222Z"
     },
     {
       "id": "uniao-rfb-simples",
@@ -52,10 +52,10 @@
       "titulo": "Calculadora RTC — Simples Nacional (última versão publicada)",
       "url": "https://api.github.com/repos/ReceitaFederal/calculadora-rtc-simples-nacional/releases/latest",
       "tipo": "github-release",
-      "ultimaVerificacaoEm": "2027-01-01T16:19:00.870Z",
+      "ultimaVerificacaoEm": "2027-01-02T15:00:42.222Z",
       "status": "mudou",
-      "ultimoHash": "a5c03c472db08e71a1ac90aa98365fce4e0eabb67cc671a36c3e419621f44324",
-      "ultimaMudancaEm": "2027-01-01T16:19:00.870Z"
+      "ultimoHash": "3ab0e007647bbcdd05d1be407dbdff5b783b15c875b1fedd35f0d18927cd39c2",
+      "ultimaMudancaEm": "2027-01-02T15:00:42.222Z"
     },
     {
       "id": "estados-confaz",
@@ -64,7 +64,7 @@
       "titulo": "Portal do CONFAZ (convênios e atos do ICMS) — URL a validar na 1ª execução",
       "url": "https://www.confaz.fazenda.gov.br/",
       "tipo": "html",
-      "ultimaVerificacaoEm": "2027-01-01T16:19:00.870Z",
+      "ultimaVerificacaoEm": "2027-01-02T15:00:42.222Z",
       "status": "falha",
       "erro": "fetch failed — UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: www.confaz.fazenda.gov.br:443, timeout: 10000ms)"
     },
@@ -76,7 +76,7 @@
       "titulo": "Legislação tributária estadual do RS (ICMS e ITCMD) — URL a validar na 1ª execução",
       "url": "https://www.legislacao.sefaz.rs.gov.br/Site/Index.aspx",
       "tipo": "html",
-      "ultimaVerificacaoEm": "2027-01-01T16:19:00.870Z",
+      "ultimaVerificacaoEm": "2027-01-02T15:00:42.222Z",
       "status": "falha",
       "erro": "fetch failed — UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: www.legislacao.sefaz.rs.gov.br:443, timeout: 10000ms)"
     }
